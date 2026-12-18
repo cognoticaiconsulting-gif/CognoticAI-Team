@@ -1,9 +1,6 @@
 // Cognotic Team — settings for your copy of the app.
-// Leave BACKEND_URL empty to run the demo (sample data kept on this device only).
 window.APP_CONFIG = {
-  // From Google Cloud → Credentials → OAuth client ID (Web application)
-  GOOGLE_CLIENT_ID: '',
-  // From Apps Script → Deploy → Web app URL (ends with /exec)
-  BACKEND_URL: '',
+  GOOGLE_CLIENT_ID: '672793884292-97r5e2uamiiuk47afqibqopb6nldvfg6.apps.googleusercontent.com',
+  BACKEND_URL: 'https://script.google.com/macros/s/AKfycbzup3Blo0f_GMDZK8yNJonSoG3ynCqt2ptVrJT9IfhWnR7Q6uzNX2ZTRylrQ4KYWU7iEg/exec',
   APP_NAME: 'Cognotic Team'
 };
